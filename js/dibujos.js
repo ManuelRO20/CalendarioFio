@@ -1,0 +1,11 @@
+var DIBUJOS={
+  moon:'<path d="M70 14a26 26 0 1 0 14 46A22 22 0 0 1 70 14z"/><path d="M20 20v6M17 23h6M98 18v6M95 21h6M100 56v4M98 58h4"/>',
+  sakura:'<circle cx="60" cy="40" r="3"/><circle cx="60" cy="26" r="9"/><circle cx="73" cy="36" r="9"/><circle cx="68" cy="52" r="9"/><circle cx="52" cy="52" r="9"/><circle cx="47" cy="36" r="9"/>',
+  wist:'<path d="M10 14h100"/><g><circle cx="26" cy="24" r="4"/><circle cx="23" cy="33" r="4"/><circle cx="29" cy="33" r="4"/><circle cx="26" cy="42" r="4"/><circle cx="26" cy="51" r="3"/></g><g><circle cx="52" cy="24" r="4"/><circle cx="49" cy="33" r="4"/><circle cx="55" cy="33" r="4"/><circle cx="52" cy="42" r="4"/><circle cx="52" cy="54" r="3"/><circle cx="52" cy="62" r="3"/></g><g><circle cx="78" cy="24" r="4"/><circle cx="75" cy="33" r="4"/><circle cx="81" cy="33" r="4"/><circle cx="78" cy="42" r="4"/><circle cx="78" cy="51" r="3"/></g><g><circle cx="100" cy="24" r="4"/><circle cx="97" cy="33" r="4"/><circle cx="103" cy="33" r="4"/><circle cx="100" cy="42" r="4"/></g>',
+  sword:'<path d="M24 62L102 24"/><path d="M98 20l8-2-2 8z"/><circle cx="36" cy="56" r="5"/><path d="M30 59l-12 6"/>',
+  heart:'<path d="M60 68C34 52 30 38 38 30c6-6 15-4 22 4 7-8 16-10 22-4 8 8 4 22-22 38z"/>',
+  apple:'<path d="M60 28c-6-5-17-3-19 8-2 13 7 24 15 24 2 0 3-1 4-1s2 1 4 1c8 0 17-11 15-24-2-11-13-13-19-8z"/><path d="M60 28c0-6 3-10 8-12"/>',
+  sweet:'<g transform="translate(-24 0)"><path d="M60 28c-6-5-17-3-19 8-2 13 7 24 15 24 2 0 3-1 4-1s2 1 4 1c8 0 17-11 15-24-2-11-13-13-19-8z"/><path d="M60 28c0-6 3-10 8-12"/></g><rect x="70" y="20" width="36" height="40" rx="3"/><path d="M70 33h36M70 47h36M82 20v40M94 20v40"/>',
+  note:'<path d="M50 56V24l30-6v32"/><circle cx="44" cy="56" r="6"/><circle cx="74" cy="50" r="6"/>',
+  check:'<g fill="currentColor" stroke="none"><rect x="18" y="19" width="14" height="14"/><rect x="46" y="19" width="14" height="14"/><rect x="74" y="19" width="14" height="14"/><rect x="32" y="33" width="14" height="14"/><rect x="60" y="33" width="14" height="14"/><rect x="88" y="33" width="14" height="14"/><rect x="18" y="47" width="14" height="14"/><rect x="46" y="47" width="14" height="14"/><rect x="74" y="47" width="14" height="14"/></g>'
+};

@@ -1,0 +1,94 @@
+:root{--bg:#f7f1e8;--ink:#2a1a1a;--mut:#85706a;--wine:#7a1f2b;--card:#fcf8f1;--on:#f7f1e8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#181012;--ink:#f1e6df;--mut:#a38f89;--wine:#d27a86;--card:#22171a;--on:#181012}}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Fraunces,Georgia,"Times New Roman",serif;line-height:1.6}
+main{max-width:720px;margin:0 auto;padding:52px 22px 40px}
+h1{font-size:clamp(2.4rem,9vw,4rem);line-height:1.05;letter-spacing:-.02em;font-weight:400;margin:0 0 22px}
+.intro{border-left:2px solid var(--wine);padding-left:18px;max-width:48ch;margin:0 0 26px;font-size:1.08rem}
+.intro p{margin:0 0 12px}
+.orn{display:flex;gap:22px;color:var(--wine);margin:0 0 34px}
+.orn svg{width:38px;height:38px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media (min-width:600px){.grid{grid-template-columns:repeat(6,1fr)}}
+.d{aspect-ratio:1;background:transparent;color:var(--ink);border:1.5px solid var(--wine);border-radius:6px;font:400 1.5rem/1 Fraunces,Georgia,serif;cursor:pointer;transition:background .15s,color .15s}
+.d:hover:not(.lock){background:var(--wine);color:var(--on)}
+.d.done{background:var(--wine);color:var(--on)}
+.d.lock{border-color:var(--mut);color:var(--mut);opacity:.45;cursor:not-allowed}
+.d:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+dialog{border:0;border-radius:8px;background:var(--card);color:var(--ink);padding:0;width:min(500px,calc(100% - 28px));max-height:calc(100% - 40px);overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(24,16,18,.6)}
+.in{padding:30px 28px 26px}
+.ph{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 25%;border-radius:6px;margin:0 0 20px;display:block}
+.tp{color:var(--mut);font-size:.95rem;margin:0 0 8px;font-style:italic}
+.in h2{margin:0 0 14px;font-size:1.9rem;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+.in p{margin:0 0 22px;font-size:1.1rem;max-width:44ch;white-space:pre-line}
+.ans{border-left:2px solid var(--wine);padding-left:14px;margin:0 0 22px;font-style:italic}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.btn{font:600 1rem Fraunces,Georgia,serif;background:var(--wine);color:var(--on);border:0;border-radius:6px;padding:9px 20px;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--mut)}
+footer{margin-top:44px;color:var(--mut);font-size:.88rem;display:flex;flex-wrap:wrap;gap:8px 20px}
+footer label{cursor:pointer}
+.strip{height:12px;background:conic-gradient(var(--wine) 25%,transparent 0 50%,var(--wine) 0 75%,transparent 0) 0 0/24px 24px}
+.art{height:110px;display:flex;align-items:center;justify-content:center;color:var(--wine);border:1.5px solid var(--wine);border-radius:6px;margin:0 0 20px;overflow:hidden}
+.art svg{height:74px;width:auto;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.art[hidden]{display:none}
+.mus{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0 0 22px;padding:12px 14px;border:1.5px solid var(--wine);border-radius:6px}
+.mus span{font-style:italic;flex:1 1 160px}
+.mus audio{width:100%}
+a.btn{text-decoration:none;display:inline-block}
+@media (prefers-reduced-motion:reduce){.d{transition:none}}
+
+
+/* Juego de adivinanza */
+#juego {
+  margin: 0 0 22px;
+}
+
+#respuestaUsuario {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  margin: 0 0 12px;
+
+  font: 1rem Fraunces, Georgia, serif;
+  color: var(--ink);
+
+  background: var(--bg);
+  border: 1.5px solid var(--wine);
+  border-radius: 6px;
+
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#respuestaUsuario::placeholder {
+  color: var(--mut);
+  opacity: 0.8;
+}
+
+#respuestaUsuario:focus {
+  border-color: var(--wine);
+  box-shadow: 0 0 0 3px rgba(122, 31, 43, 0.12);
+}
+
+#comprobar {
+  width: 100%;
+}
+
+#mensajeRespuesta {
+  margin: 12px 0 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--wine);
+  font-weight: 600;
+}
+
+#respuestaUsuario:disabled,
+#comprobar:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+

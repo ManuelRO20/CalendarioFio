@@ -1,0 +1,1 @@
+Si quieres que una canción suene dentro de la página, pon aquí el mp3 y escribe su ruta en el día, por ejemplo: musica: ["Mi canción", "audio/cancion.mp3"]

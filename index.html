@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>24 días para Fio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+<div class="strip" aria-hidden="true"></div>
+
+<main>
+
+<h1>24 días para Fiorela Carhuacusma Pineda</h1>
+
+<div class="intro">
+<p>Hola, Fiorela... o mejor dicho, mi Fio. ❤️ Quizás no pude regalarte un calendario de Adviento de esos que encuentras en las tiendas, pero quise hacer uno yo mismo, con mis propias manos y, sobre todo, con todo el cariño que te tengo.</p>
+
+<p>Quería darte algo diferente, algo que no fuera simplemente abrir un regalo y ya, sino que pudieras descubrir poquito a poquito. Por eso preparé 24 días con mensajes, recuerdos, canciones, pequeñas sorpresas y algunas ocurrencias mías que espero que te saquen una sonrisa.</p>
+
+<p>Cada casilla tiene un pedacito de mí y está hecha pensando en ti. Me gustaría que disfrutaras cada día, que leas con calma lo que te escribí y que escuches las canciones que elegí especialmente para acompañar cada momento.</p>
+
+<p>Ojalá que, aunque no pueda estar a tu lado todos estos días, este pequeño calendario consiga hacerte sentir un poquito más cerca de mí.</p>
+
+<p>Así que, mi Fio, bienvenida a tus 24 días. Espero que disfrutes este pequeño regalo tanto como yo disfruté preparándolo para ti. Te amo muchísimo. ❤️</p>
+
+
+<div class="orn" aria-hidden="true">
+
+  <svg viewBox="0 0 64 64">
+    <path d="M32 20c-6-5-18-3-20 9-2 14 8 26 16 26 3 0 3-1 4-1s1 1 4 1c8 0 18-12 16-26-2-12-14-14-20-9z"/>
+    <path d="M32 20c0-6 3-11 9-13"/>
+  </svg>
+
+  <svg viewBox="0 0 64 64">
+    <rect x="12" y="10" width="40" height="44" rx="4"/>
+    <path d="M12 24h40M12 38h40M26 10v44M40 10v44"/>
+  </svg>
+
+  <svg viewBox="0 0 64 64">
+    <circle cx="32" cy="32" r="6"/>
+    <circle cx="32" cy="15" r="8"/>
+    <circle cx="49" cy="28" r="8"/>
+    <circle cx="43" cy="47" r="8"/>
+    <circle cx="21" cy="47" r="8"/>
+    <circle cx="15" cy="28" r="8"/>
+  </svg>
+
+  <svg viewBox="0 0 64 64">
+    <path d="M32 54C10 38 6 24 14 16c6-6 14-3 18 3 4-6 12-9 18-3 8 8 4 22-18 38z"/>
+  </svg>
+
+</div>
+
+<!-- Calendario -->
+<div class="grid" id="g"></div>
+
+
+</main>
+
+<!-- Ventana de cada día -->
+<dialog id="dl">
+
+<div class="in">
+
+  <img class="ph" id="di" alt="" hidden>
+
+  <div class="art" id="ar" hidden></div>
+
+  <div class="tp" id="dd"></div>
+
+  <h2 id="dt"></h2>
+
+  <p id="dp"></p>
+
+  <!-- Respuesta normal -->
+  <div class="ans" id="da" hidden></div>
+
+  <!-- Adivinanza del día 15 -->
+  <div id="juego" hidden>
+
+    <input
+      type="text"
+      id="respuestaUsuario"
+      placeholder="Escribe tu respuesta..."
+      autocomplete="off"
+    >
+
+    <button class="btn" id="comprobar">
+      Comprobar respuesta
+    </button>
+
+    <p id="mensajeRespuesta"></p>
+
+  </div>
+
+  <!-- Música -->
+  <div class="mus" id="mu" hidden>
+
+    <span>
+      Canción de hoy: <b id="mn"></b>
+    </span>
+
+    <a class="btn" id="ml" target="_blank" rel="noopener">
+      Escuchar
+    </a>
+
+    <audio id="au" controls hidden></audio>
+
+  </div>
+
+  <!-- Botones -->
+  <div class="row">
+
+    <button class="btn" id="rv" hidden>
+      Ver respuesta
+    </button>
+
+    <button class="btn alt" id="cl">
+      Cerrar
+    </button>
+
+  </div>
+
+</div>
+
+</dialog>
+
+<!-- Archivos JavaScript -->
+<script src="js/dibujos.js"></script>
+
+<script src="dias/dia01.js"></script>
+<script src="dias/dia02.js"></script>
+<script src="dias/dia03.js"></script>
+<script src="dias/dia04.js"></script>
+<script src="dias/dia05.js"></script>
+<script src="dias/dia06.js"></script>
+<script src="dias/dia07.js"></script>
+<script src="dias/dia08.js"></script>
+<script src="dias/dia09.js"></script>
+<script src="dias/dia10.js"></script>
+<script src="dias/dia11.js"></script>
+<script src="dias/dia12.js"></script>
+<script src="dias/dia13.js"></script>
+<script src="dias/dia14.js"></script>
+<script src="dias/dia15.js"></script>
+<script src="dias/dia16.js"></script>
+<script src="dias/dia17.js"></script>
+<script src="dias/dia18.js"></script>
+<script src="dias/dia19.js"></script>
+<script src="dias/dia20.js"></script>
+<script src="dias/dia21.js"></script>
+<script src="dias/dia22.js"></script>
+<script src="dias/dia23.js"></script>
+<script src="dias/dia24.js"></script>
+
+<!-- JavaScript principal -->
+<script src="js/app.js"></script>
+
+</body>
+</html>
